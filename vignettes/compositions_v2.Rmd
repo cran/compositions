@@ -28,7 +28,7 @@ knitr::kable(tbl)
 ```
 In this table, the first three columns correspond to three binary questions that guide you in choosing the right geometry for your data
 
-* are your data iherently counts, or can they be understood to be continuos data (even if they are discretized)?
+* are your data inherently counts, or can they be understood to be continuous data (even if they are discretized)?
 * do your data carry information about a total sum, or is their sum irrelevant/a non-informative artifact?   
 * is the scale of your data a relative one (also know as *ratio scale*) or rather an absolute one (aka. *interval scale*)?
 
@@ -197,7 +197,7 @@ tbHydro = tibble::as_tibble(Hydrochem)
 tbHydro$comp = xc
 tbHydro$comp$Ca
 ```
-would return the same as `xc$Ca`. This is not included here to redude the dependencies of this package. Note that this trick does not work with "data.frame" objects, because `[<-` takes care of removing the column names of the composition before attaching it.
+would return the same as `xc$Ca`. This is not included here to reduce the dependencies of this package. Note that this trick does not work with "data.frame" objects, because `[<-` takes care of removing the column names of the composition before attaching it.
 
 
 This property of *self-back-transformability* is the single most important addition to "compositions" v2, and will experiment improvements in the future. In particular, we strive to make the recovery of column names automatic in the near future.

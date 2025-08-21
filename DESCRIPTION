@@ -1,10 +1,17 @@
 Package: compositions
-Version: 2.0-8
-Date: 2024-01-25
+Version: 2.0-9
+Date: 2025-08-20
 Title: Compositional Data Analysis
-Author: K. Gerald van den Boogaart <boogaart@hzdr.de>, 
-	Raimon Tolosana-Delgado, Matevz Bren  
-Maintainer: K. Gerald van den Boogaart <support@boogaart.de>
+Authors@R: c(person(given = c("K.", "Gerald"),
+                      family = "van den Boogaart",
+                      role = c("aut", "cre"),
+                      email = "support@boogaart.de"),
+               person(given = "Raimon",
+                      family = "Tolosana-Delgado",
+                      role = "aut"),
+               person(given = "Matevz",
+                      family = "Bren",
+                      role = "aut"))
 Depends: R (>= 3.6)
 Imports: methods, utils, grDevices, stats, tensorA, robustbase, bayesm,
         graphics, MASS
@@ -17,6 +24,10 @@ URL: http://www.stat.boogaart.de/compositions/
 VignetteBuilder: knitr
 RoxygenNote: 7.1.1
 NeedsCompilation: yes
-Packaged: 2024-01-31 11:51:19 UTC; raimon
+Packaged: 2025-08-20 15:18:34 UTC; tolosana
+Author: K. Gerald van den Boogaart [aut, cre],
+  Raimon Tolosana-Delgado [aut],
+  Matevz Bren [aut]
+Maintainer: K. Gerald van den Boogaart <support@boogaart.de>
 Repository: CRAN
-Date/Publication: 2024-01-31 15:30:14 UTC
+Date/Publication: 2025-08-21 08:40:24 UTC

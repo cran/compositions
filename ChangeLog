@@ -1,3 +1,6 @@
+Version 2.0-9
+   * manpages: links to functions in other packages corrected
+
 Version 2.0-8
    * test files report all warnings, as `options(warn=1)` has been included in
 each one; numerical results have been rounded to three digits, to ease comparison;

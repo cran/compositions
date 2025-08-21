@@ -15,13 +15,13 @@ CoDaDendrogram(X, V = NULL, expr=NULL, mergetree = NULL, signary = NULL,
   \item{X}{ data set to plot (an rcomp or acomp object) }
   \item{V}{ basis to use, described as an ilr matrix }
   \item{expr}{ a formula describing the partition basis, as with \code{\link{balanceBase}} }
-  \item{mergetree}{ basis to use, described as a merging tree (as in \code{\link{hclust}}) }
+  \item{mergetree}{ basis to use, described as a merging tree (as in \code{\link[stats]{hclust}}) }
   \item{signary}{ basis to use, described as a sign matrix (as in the example below)}
   \item{range}{ minimum and maximum value for all coordinates (horizontal axes) }
   \item{...}{further parameters to pass to any function, be it a plotting function or one related to the "type" parameter below; likely to produce lots of warnings}
   \item{xlim}{ minimum and maximum values for the horizontal direction of the plot (related to number of parts) }
   \item{ylim}{ minimum and maximum values for the vertical direction of the plot (related to variance of coordinates) }
-  \item{yaxt}{ axis type for the vertical direction of the plot (see \code{\link{par}})}
+  \item{yaxt}{ axis type for the vertical direction of the plot (see \code{\link[graphics]{par}})}
   \item{box.pos}{ if type="boxplot", this is the relative position of the box in the vertical direction: 0 means centered on the axis, -1 aligned below the axis and +1 aligned above the axis }
   \item{box.space}{ if type="boxplot", size of the box in the vertical direction as a portion of the minimal variance of the coordinates }
   \item{col.tree}{ color for the horizontal axes }
@@ -42,7 +42,7 @@ CoDaDendrogram(X, V = NULL, expr=NULL, mergetree = NULL, signary = NULL,
   CoDa-dendrogram, as defined by Egozcue and Pawlowsky-Glahn
   (2005). This is a representation of the following elements:
   \describe{
-  \item{a}{a hierarchical partition (which can be specified either through an ilrBase matrix (see \code{\link{ilrBase}}), a merging tree structure (see \code{\link{hclust}}) or a signary matrix (see \code{\link{gsi.merge2signary}}))}
+  \item{a}{a hierarchical partition (which can be specified either through an ilrBase matrix (see \code{\link{ilrBase}}), a merging tree structure (see \code{\link[stats]{hclust}}) or a signary matrix (see \code{\link{gsi.merge2signary}}))}
   \item{b}{the sample mean of each coordinate of the ilr basis associated to that partition}
   \item{c}{the sample variance of each coordinate of the ilr basis associated to that partition}
   \item{d}{optionally (potentially!), any graphical representation of each coordinate, as long as this representation is suitable for a univariate data set (box-plot, histogram, dispersion and kernel density are programmed or intended to, but any other may be added with little work).}
@@ -50,7 +50,7 @@ CoDaDendrogram(X, V = NULL, expr=NULL, mergetree = NULL, signary = NULL,
 
   Each coordinate is represented in a horizontal axis, which limits correspond to the values given in the parameter \code{range}. The vertical bar going up from each one of these coordinate axes represent the variance of that specific coordinate, and the contact point the coordinate mean. Note that to be able to represent an initial dendrogram, the first call to this function must be given a full data set, as means and variances must be computed. This information is afterwards stored in a global list, to add any sort of new material to all coordinates.
 \cr
-The default option is \code{type="boxplot"}, which produces a box-plot for each coordinate, customizable using \code{box.pos} and \code{box.space}, as well as typical \code{\link{par}} parameters (col, border, lty, lwd, etc.). To obtain only the first three aspects, the function must be called with \code{type="lines"}. As extensions, one might represent a single datum/few data (e.g., a mean or a random subsample of the data set) calling the function with \code{add=TRUE} and \code{type="points"}. Other options (calling functions \code{\link{histogram}} or \code{\link{density}}, and admitting their parameters) will be  also soon available.
+The default option is \code{type="boxplot"}, which produces a box-plot for each coordinate, customizable using \code{box.pos} and \code{box.space}, as well as typical \code{\link[graphics]{par}} parameters (col, border, lty, lwd, etc.). To obtain only the first three aspects, the function must be called with \code{type="lines"}. As extensions, one might represent a single datum/few data (e.g., a mean or a random subsample of the data set) calling the function with \code{add=TRUE} and \code{type="points"}. Other options (calling functions \code{\link[graphics]{hist}} or \code{\link[stats]{density}}, and admitting their parameters) will be  also soon available.
 \cr
 Note that the original coda-dendrogram as defined by Egozcue and Pawlowsky-Glahn (2005) works with acomp objects and ilr bases. Functionality is extended to rcomp objects using calls to \code{\link{idt}}.
 }

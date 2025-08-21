@@ -55,7 +55,7 @@
 \note{
   This routine and the documentation is based on mix.Quad2net from the
   MixeR-package of Vladimir Batagelj and Matevz Bren, and has been
-  contributed by Matevz Bren to this package. Only slight modifications
+  contributed by Matevz Bren to this package. Modifications
   have been applied to make function compatible with the philosophy and
   objects of the compositions package.
 }
@@ -68,7 +68,7 @@
     Data} Monographs on Statistics and Applied Probability. Chapman &
   Hall Ltd., London (UK). 416p.\cr
 
-  \url{http://vlado.fmf.uni-lj.si/pub/MixeR/}
+  %{http://vlado.fmf.uni-lj.si/pub/MixeR/}
   
   \url{http://www.grunch.net/synergetics/quadxyz.html}\cr
 

@@ -41,7 +41,7 @@ pairwisePlot(X,Y,...)
         used? defaults to red. }
   \item{add.robust}{logical, to control the addition of a robust regression line
          in each panel. Ignored if covariable is a factor. This is nowadays 
-         based on \code{\link{lmrob}}, but this can change in the future.}
+         based on \code{\link[robustbase]{lmrob}}, but this can change in the future.}
   \item{rob.col}{in case the robust regression line is added, which color should be
         used? Defaults to blue. }   
   }
@@ -58,7 +58,7 @@ ignored without harm.
 Optionally, classical and/or robust regression lines can be drawn, though
 only for non-factor covariables.
 
-It may be convenient to use \code{\link{par}} capabilities to fit the device
+It may be convenient to use \code{\link[graphics]{par}} capabilities to fit the device
 characteristics to the plot, in particular arguments \code{mar} and \code{oma}.
 }
 \references{

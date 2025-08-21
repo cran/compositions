@@ -1,6 +1,6 @@
 8ca43cbc842c2336e835926c2166c28b *COPYING
-c6df16f40d25c0adcb45083f4246da0e *ChangeLog
-3ced7f4192e672e3d1629332ca314348 *DESCRIPTION
+747ad1d364222247a126927a7bf1e140 *ChangeLog
+b8ec8cb87769677c239a269aa90fb05a *DESCRIPTION
 2816401d20c18f6768b37e29df459478 *INDEX
 01ddf8d7891322bc224070b0bb98b54e *NAMESPACE
 6702719fd519c78eee9b155aa80e2a78 *R/3d.R
@@ -19,8 +19,8 @@ e86b47c29eb8642d53e63ac217e4ef8e *R/and.R
 2fa8ecb62c588c16f90eb4b29737d9fa *R/tricks.R
 5b59285fda29808dedbbdfd4393ccfff *R/zerotreatment.R
 79fba62b2e3c3dc3299adc33174b80f9 *R/zzz.R
-021c0794475ec3cde9f2bfa11db4a3c6 *build/partial.rdb
-86f62f79967a01a4707d94e366815e67 *build/vignette.rds
+88af7b7f8dd20658344eab7f8a48076b *build/partial.rdb
+484ddcb2365730a2240ca07f8020a1e7 *build/vignette.rds
 e51080c7a4bb30a997571c606c197b8c *data/Aar.rda
 e8b69434d23cc7c8ec3ed1d7ee176dfb *data/Activity10.rda
 1907520379a3be1edb7474d4d5ea6289 *data/Activity31.rda
@@ -54,11 +54,11 @@ ff0ff1821bb146e5089915db52932255 *data/SerumProtein.rda
 1b9d0973d5107fd604c0ba8dabcafbe1 *data/juraset.rda
 a509a2c9b9c0daf94518034cb71ad5f6 *demo/00Index
 18c2d7905a60975bf4a37b377dda913e *demo/compplots.R
-498a0bd89a279d505397864d26bb482f *inst/doc/UsingCompositions.pdf
+42d3c80fae3742b73ada046dd2ba095d *inst/doc/UsingCompositions.pdf
 5dee5a791a285439740cbbdaae31ff48 *inst/doc/UsingCompositions.rnw
 eab2028d6ba15327915e6ba3f5623d3f *inst/doc/compositions_v2.R
-e515597df0307502431db05010fb10c3 *inst/doc/compositions_v2.Rmd
-21421b695ffa9caa3841ac0a30f0f032 *inst/doc/compositions_v2.html
+cff26651b856661df2bd92c1ff5efc45 *inst/doc/compositions_v2.Rmd
+33b1c8aaafd8e76c585395f4ba33869a *inst/doc/compositions_v2.html
 82027d56fcfc49f8d5d65a172e32a800 *man/Aar.Rd
 098aa94b7a4bb74fed370be7f199eb95 *man/Activity10.Rd
 3bea0641e9ddc5b3ad805528ee25d00c *man/Activity31.Rd
@@ -119,7 +119,7 @@ ff8029df21a09a8f1d8c0605c0042e1d *man/clo.Rd
 cc3c59f42c1ddfb23863b42ca947c363 *man/clr.Rd
 d8bb246b6a305b4c2abf1372f64a15f1 *man/clr2ilr.Rd
 16e4d10343637a8fe48376a78e029b27 *man/clusterfinder.Rd
-38b94604bffe3937ab6089683a64ebfd *man/codadendrogram.Rd
+8100a622991fe0b822b718ad8c7ebe27 *man/codadendrogram.Rd
 42e2487ab2798c3e944964c96a409c6c *man/coloredbiplot.Rd
 e53bf3a9669b33b6cb5ae81d65686200 *man/colorsforoutliers.Rd
 08aa729a19cc3db92274a0c635c27623 *man/compOKriging.Rd
@@ -181,7 +181,7 @@ f6fd99d078ac862b231c230791bdadab *man/ipt.Rd
 9881e525597fd15153f7ad94dd74bc57 *man/isoportion.Rd
 f69e76de5c5ae1feb6d2e6565b0aef8d *man/jura.Rd
 34fa173255c067f6901459b22a3b9c50 *man/kdeDirichlet.Rd
-dd45c2d8e4bd2a365e4002da64cf0eb0 *man/kingtetrahedron.Rd
+23fecf5d39b5d8e07d9046ad4583eb5e *man/kingtetrahedron.Rd
 07ae7bf58cf12a7feaca7e8dd6284296 *man/lines.Rd
 11db850d47f6de7b3399428d0022ca31 *man/logratioVariogram.Rd
 cb6ebf819d0104eb04a353a8b6c0826b *man/lrvgram.Rd
@@ -202,7 +202,7 @@ a2a52fcf7969fae6878c30b0a833b233 *man/oneOrDataset.Rd
 018b6bc98b2944f59a7a8cffd40bcb7f *man/outlierclassifier.Rd
 815060c29c8857ef4e2d5f5ed2f86537 *man/outlierplot.Rd
 42bb1a8cf145a404c22f6f1475099d2c *man/outliers.Rd
-d9a7f95bc910777815b00d8c40e55431 *man/pairwisePlot.Rd
+1b6e975d6c85afdc55ebaaa5d6f7465d *man/pairwisePlot.Rd
 e4bff5ad495c08747ba8c0e336c08e79 *man/panelAcomp.Rd
 dbe7bb1ecf6a3175b203cb871d85baea *man/parametricMat.Rd
 546d5900933360f3705b61ecbac051dc *man/perturbe.Rd
@@ -223,7 +223,7 @@ b3a23ac3b05d0cd6043feba6a428c0c7 *man/princomprmult.Rd
 c253ecefbbc39a2f4fb6f1688afbf035 *man/princomprplus.Rd
 25b1d29f8d05ba9a66649aea982a4ee3 *man/print.Rd
 03209bd1c5cd683fe3d8121d1c8d41b9 *man/pwlr.Rd
-cad29146bd82435a99d056ec0c4ba418 *man/pwlrPlot.Rd
+c65025fa972e72bd71c4b81f3f0f0681 *man/pwlrPlot.Rd
 52d2453b4b580519e49bb74a33873496 *man/qqnorm.Rd
 24b0dbc26d7b8ce67d6ec9852175df95 *man/rDirichlet.Rd
 9b34a4282a1a29f5e268f56fcb524751 *man/raitchison.Rd
@@ -290,4 +290,4 @@ b03174002e00c3f3e5a597991346be76 *tests/geostat.R
 d5c4e9436b0d370c1140bcfcea484787 *tests/juraset.dat
 196940b0ac1cf7082efeee95a51fb0cb *tests/quickcheck.R
 5dee5a791a285439740cbbdaae31ff48 *vignettes/UsingCompositions.rnw
-e515597df0307502431db05010fb10c3 *vignettes/compositions_v2.Rmd
+cff26651b856661df2bd92c1ff5efc45 *vignettes/compositions_v2.Rmd
